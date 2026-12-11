@@ -4,5 +4,5 @@ This is a multisection portfolio website which is used for Hack Club Phantom
 - a picture of a cat
 
 # screen shots
-- main page
+## main page
 ![alt text](image.png)
